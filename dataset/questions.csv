@@ -1,0 +1,1321 @@
+domain,question
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
+HR,Tell me about yourself
+HR,Why should we hire you
+HR,What are your strengths
+HR,What are your weaknesses
+HR,Describe a challenge you faced
+HR,Where do you see yourself in 5 years
+TECH,What is machine learning
+TECH,Explain recursion
+TECH,What is DBMS
+TECH,Explain OOP concepts
+TECH,What is an algorithm
+TECH,What is Python
+DSA,What is a linked list
+DSA,Explain binary search
+DSA,What is time complexity
+DSA,Difference between stack and queue
+DSA,What is a tree
+DSA,Explain dynamic programming
+PROJECT,Explain your project
+PROJECT,What challenges did you face in your project
+PROJECT,What technologies did you use
+PROJECT,How did you design your system
+PROJECT,What did you learn from your project
+BEHAVIORAL,Tell me about a time you worked in a team
+BEHAVIORAL,Describe a conflict you handled
+BEHAVIORAL,How do you manage deadlines
+BEHAVIORAL,Tell me about a leadership experience
+BEHAVIORAL,How do you handle failure
+CS_CORE,What is operating system
+CS_CORE,Explain process vs thread
+CS_CORE,What is memory management
+CS_CORE,What is deadlock
+CS_CORE,Explain CPU scheduling
